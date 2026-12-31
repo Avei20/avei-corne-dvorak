@@ -1,0 +1,26 @@
+# Labels for the diagram. Regenerate from the repo root:
+#   keymap -c keymap-drawer/config.yaml parse -z config/corne.keymap > keymap-drawer/corne.yaml
+#   keymap -c keymap-drawer/config.yaml draw keymap-drawer/corne.yaml > keymap-drawer/corne.svg
+# For tap dance keys the top label is what a double tap sends.
+parse_config:
+  raw_binding_map:
+    "&td0": {t: TAB, s: 2x ESC}
+    "&td2": {t: SPACE, s: 2x ENT}
+    "&td3": {t: /, s: "2x ?"}
+    "&td4": {t: "'", s: '2x "'}
+    "&td6": {t: \, s: 2x |}
+    "&td7": {t: "-", s: 2x _}
+    "&td8": {t: ;, s: "2x :"}
+    "&td9": {t: ",", s: 2x <}
+    "&td12": {t: GUI, s: 2x ALT}
+    "&td13": {t: Q, s: "2x @"}
+    "&td14": {t: "@", s: 2x ^}
+    "&td16": {t: SHIFT, h: sticky, s: 2x CAPS}
+    "&tog GAME": {t: GAME, h: on / off}
+    "&bt BT_SEL 4": BT5
+    "&bt BT_SEL 3": BT4
+    "&bt BT_SEL 2": BT3
+    "&bt BT_SEL 1": BT2
+    "&bt BT_SEL 0": BT1
+draw_config:
+  footer_text: ""

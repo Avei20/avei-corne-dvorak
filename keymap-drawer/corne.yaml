@@ -1,9 +1,9 @@
 layout: {zmk_keyboard: corne}
 layers:
-  default:
-  - '&td0'
-  - '&td4'
-  - '&td9'
+  BASE:
+  - {t: TAB, s: 2x ESC}
+  - {t: '''', s: 2x "}
+  - {t: ',', s: 2x <}
   - .
   - P
   - Y
@@ -25,9 +25,9 @@ layers:
   - {t: N, h: RALT}
   - {t: S, h: RGUI}
   - '-'
-  - '&td16'
-  - '&td8'
-  - '&td13'
+  - {t: SHIFT, h: sticky, s: 2x CAPS}
+  - {t: ;, s: '2x :'}
+  - {t: Q, s: 2x @}
   - J
   - K
   - X
@@ -37,13 +37,99 @@ layers:
   - V
   - Z
   - '`'
-  - '&td12'
-  - raise
-  - '&td2'
-  - '&td2'
-  - lower
-  - '&td12'
-  lower:
+  - {t: GUI, s: 2x ALT}
+  - SYM
+  - {t: SPACE, s: 2x ENT}
+  - {t: SPACE, s: 2x ENT}
+  - NUM
+  - {t: GUI, s: 2x ALT}
+  GAME:
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - BSPC
+  - LSHIFT
+  - A
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - ''''
+  - LCTRL
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - {t: GAME, h: on / off}
+  - LALT
+  - GNUM
+  - SPACE
+  - RET
+  - NUM
+  - RGUI
+  GNUM:
+  - ESC
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  NUM:
   - {t: ▽, type: trans}
   - {t: '7', s: '['}
   - {t: '5', s: '{'}
@@ -86,7 +172,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  raise:
+  SYM:
   - {t: ▽, type: trans}
   - '['
   - '{'
@@ -103,8 +189,8 @@ layers:
   - '~'
   - '%'
   - '`'
-  - '&td3'
-  - '&td14'
+  - {t: /, s: '2x ?'}
+  - {t: '@', s: 2x ^}
   - {t: ▽, type: trans}
   - LEFT
   - UP
@@ -115,8 +201,8 @@ layers:
   - $
   - '&'
   - '#'
-  - '&td7'
-  - '&td6'
+  - {t: '-', s: 2x _}
+  - {t: \, s: 2x |}
   - {t: ▽, type: trans}
   - HOME
   - DOWN
@@ -129,7 +215,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  bt_media:
+  BT:
   - ESC
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -143,11 +229,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
-  - {t: BT, h: '3'}
-  - {t: BT, h: '4'}
+  - BT1
+  - BT2
+  - BT3
+  - BT4
+  - BT5
   - LEFT
   - PREV
   - PP
@@ -165,7 +251,7 @@ layers:
   - VOL UP
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: GAME, h: on / off}
   - LALT
   - {type: held}
   - SPACE
