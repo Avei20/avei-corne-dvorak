@@ -3,5 +3,18 @@ name: Build ZMK firmware
 on: [push, pull_request, workflow_dispatch]
 
 jobs:
+  # Names the download by version, e.g. corne-v42-20270102-1a2b3c4:
+  # build number, build date (Jakarta) and commit.
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      archive: ${{ steps.name.outputs.archive }}
+    steps:
+      - id: name
+        run: echo "archive=corne-v${GITHUB_RUN_NUMBER}-$(TZ=Asia/Jakarta date +%Y%m%d)-${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+
   build:
+    needs: version
     uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3
+    with:
+      archive_name: ${{ needs.version.outputs.archive }}
