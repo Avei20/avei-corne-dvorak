@@ -1,0 +1,5 @@
+description: Receives the active Bluetooth slot from the left half
+
+compatible: "avei,behavior-slot-info"
+
+include: two_param.yaml

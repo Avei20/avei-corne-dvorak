@@ -1,0 +1,27 @@
+# The active Bluetooth slot on the right half's OLED.
+config PROFILE_NAMES
+    def_bool y
+    depends on ZMK_SPLIT_BLE
+    # A Bluetooth address only fits across the screen in this size.
+    select LV_FONT_MONTSERRAT_10 if ZMK_DISPLAY && !ZMK_SPLIT_ROLE_CENTRAL
+
+# One name per Bluetooth slot. A slot with no name shows the paired device's address.
+config PROFILE_NAME_1
+    string "Name of Bluetooth slot 1"
+    default ""
+
+config PROFILE_NAME_2
+    string "Name of Bluetooth slot 2"
+    default ""
+
+config PROFILE_NAME_3
+    string "Name of Bluetooth slot 3"
+    default ""
+
+config PROFILE_NAME_4
+    string "Name of Bluetooth slot 4"
+    default ""
+
+config PROFILE_NAME_5
+    string "Name of Bluetooth slot 5"
+    default ""

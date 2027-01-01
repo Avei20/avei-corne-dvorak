@@ -78,6 +78,12 @@
 
 / {
     behaviors{
+        // Carries the active Bluetooth slot to the right OLED (see src/slot_info.h).
+        slotinfo: slotinfo {
+            compatible = "avei,behavior-slot-info";
+            #binding-cells = <2>;
+        };
+
         // Create home row mod
 
         hml: home_row_mod_left {
