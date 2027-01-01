@@ -56,7 +56,7 @@ layers:
   - O
   - P
   - BSPC
-  - LSHIFT
+  - LCTRL
   - A
   - S
   - D
@@ -68,7 +68,7 @@ layers:
   - L
   - ;
   - ''''
-  - LCTRL
+  - LSHIFT
   - Z
   - X
   - C
